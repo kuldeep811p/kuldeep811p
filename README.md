@@ -1,5 +1,5 @@
 # 💫 About Me:
-🎓 I'm an Integrated M.Tech student at **VIT Bhopal**, specializing in **AIML**.<br>💻 Currently focusing on **DSA** and **Web Development**.<br>🔍 Looking for **internship opportunities** to apply and grow my skills.<br>😄 Pronouns: he/him
+🎓 I'm an Integrated M.Tech student at **VIT Bhopal**, specializing in **AIML**.<br>💻 Building a strong foundation in **Data Structures & Algorithms** and developing **full-stack web applications**.<br>🔍 Seeking a Summer 2026/2027 Engineering **Internship** where I can leverage my skills in AI/ML and Web Dev.<br>😄 Pronouns: he/him
 
 
 ## 🌐 Socials:
