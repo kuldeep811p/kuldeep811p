@@ -12,6 +12,7 @@ I'm interested in building practical software and AI/ML solutions. I enjoy explo
 
 ## 🚀 Featured Projects
 
+- **[LinguaAI Translator](https://github.com/kuldeep811p/Pinnacle-Labs--Lingua-AI-translator)** – A browser-based translator supporting 100+ languages, real-time translation, text-to-speech, translation history, and usage statistics. **[Live Demo](https://kuldeep811p.github.io/Pinnacle-Labs--Lingua-AI-translator/)**.
 - **[VayuSurya-AI](https://github.com/kuldeep811p/VayuSurya-AI)** – AI-based renewable energy generation forecasting for solar and wind.
 - **[MARCOS](https://github.com/kuldeep811p/MARCOS)** – A Gemini-powered multimodal AI assistant.
 - **[Speak-to-Report](https://github.com/kuldeep811p/speak-to-report)** – A voice-first civic grievance reporting project.
