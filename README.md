@@ -5,7 +5,7 @@
 I'm interested in building practical software and AI/ML solutions. I enjoy exploring machine learning, working with data, and developing web applications while strengthening my problem-solving and development skills.
 
 - 🔭 Exploring **AI/ML, Data Science, and Full-Stack Development**
-- 🌱 Currently strengthening my foundations in **Python, C++, DSA, and machine learning**
+- 🌱 Currently strengthening my foundations in **Python, C++, JAVA, DSA, and machine learning**
 - 🤝 Interested in collaborating on meaningful AI/ML and software projects
 - 🎯 Open to **2027 internship opportunities** in AI/ML, software development, and related roles
 - 😄 Pronouns: he/him
