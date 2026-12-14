@@ -25,7 +25,6 @@ I'm interested in building practical software and AI/ML solutions. I enjoy explo
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![JAVA](https://img.shields.io/badge/C%2B%2B-00589C?style=for-the-badge&logo=c%2A%2A&logoColor=white)
 
 **Web Development**
 
