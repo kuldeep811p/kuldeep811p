@@ -20,6 +20,10 @@ I'm interested in building practical software and AI/ML solutions. I enjoy explo
 - **[MedSumm](https://github.com/kuldeep811p/medsumm)** – An AI-assisted health-record and pre-consultation summarization project.
 - **[AIML-CineMatch](https://github.com/kuldeep811p/AIML-cinematch)** – A movie recommendation system exploring collaborative filtering and SVD.
 
+## 🌍 Open-Source Contributions
+
+- **[AutoXGB – PR #136](https://github.com/esploro-group/autoxgb/pull/136)** – Contributed a Python unit test to validate local GitHub links in `llms.txt`, including file and directory checks. The pull request was reviewed and merged into the project's `main` branch.
+
 ## 💻 Tech Stack
 
 **Programming Languages**
