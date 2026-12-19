@@ -20,7 +20,7 @@ I'm interested in building practical software and AI/ML solutions. I enjoy explo
 
 ## 🚀 Featured Projects
 
-- **[VayuSurya-AI](https://github.com/kuldeep811p/VayuSurya-AI)** — Renewable-energy forecasting prototype for solar and wind generation, with uncertainty ranges and explainability. **[Live App](https://vayusurya-ai.streamlit.app/)**
+- **[VayuSurya-AI](https://github.com/kuldeep811p/VayuSurya-AI)** — Renewable-energy forecasting for solar and wind generation, with uncertainty ranges and explainability. **[Live App](https://vayusurya-ai.streamlit.app/)**
 - **[MARCOS](https://github.com/kuldeep811p/MARCOS)** — Gemini-powered multimodal assistant for exploring prompts, documents, code-generation workflows. **[Live Demo](https://marcos-aub9ibee7-kuldeep-parmar-s-projects.vercel.app/)**
 - **[Speak-to-Report](https://github.com/kuldeep811p/speak-to-report)** — Voice-first civic grievance reporting prototype with citizen and officer workflows. **[Live Demo](https://speak-to-report.onrender.com/)**
 - **[MedSumm](https://github.com/kuldeep811p/medsumm)** — AI-assisted concept for organizing health records and preparing pre-consultation summaries. **[Project Demo](https://medsumm-kp.lovable.app/)**
