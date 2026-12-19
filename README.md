@@ -9,23 +9,30 @@ I'm interested in building practical software and AI/ML solutions. I enjoy explo
 - 🌱 Currently strengthening my foundations in **Python, C++, JAVA, DSA, and machine learning**
 - 🤝 Interested in collaborating on meaningful AI/ML and software projects
 - 🎯 Open to **2027 internship opportunities** in AI/ML, software development, and related roles
-- 😄 Pronouns: he/him
+- 🎯 Open to **2027 internship opportunities** in AI/ML, software development, and related roles
+
+## 🏆 Achievements & Experience
+
+- **Google Gemini Student Ambassador — 2026 session:** Selected to represent the student community and promote learning around Gemini and AI.
+- **Unstop Campus Champion — 2026:** Encouraged students to explore learning activities, competitions, and opportunities on Unstop.
+- **CodSoft — 1-month internship:** Completed a one-month internship experience.
+- **Finalist — Scale X Whisper Flow Hackathon 2026:** Reached the final round with my team.
 
 ## 🚀 Featured Projects
 
-- **[LinguaAI Translator](https://github.com/kuldeep811p/Pinnacle-Labs--Lingua-AI-translator)** – A web-based translator with 26 language options and text-to-speech. **[Live Demo](https://kuldeep811p.github.io/Pinnacle-Labs--Lingua-AI-translator/)**.
-- **[VayuSurya-AI](https://github.com/kuldeep811p/VayuSurya-AI)** – AI-based renewable energy generation forecasting for solar and wind. **[Live App](https://vayusurya-ai.streamlit.app/)**.
-- **[MARCOS](https://github.com/kuldeep811p/MARCOS)** – A Gemini-powered multimodal AI assistant. **[Live Demo](https://marcos-aub9ibee7-kuldeep-parmar-s-projects.vercel.app/)**.
-- **[Speak-to-Report](https://github.com/kuldeep811p/speak-to-report)** – A voice-first civic grievance reporting project. **[Live Demo](https://speak-to-report.onrender.com/)**.
-- **[MedSumm](https://github.com/kuldeep811p/medsumm)** – An AI-assisted health-record and pre-consultation summarization project.
-- **[AIML-CineMatch](https://github.com/kuldeep811p/AIML-cinematch)** – A movie recommendation system exploring collaborative filtering and SVD.
+- **[VayuSurya-AI](https://github.com/kuldeep811p/VayuSurya-AI)** — Renewable-energy forecasting prototype for solar and wind generation, with uncertainty ranges and explainability. Built for the AI for Bharat Hackathon. **[Live App](https://vayusurya-ai.streamlit.app/)**
+- **[MARCOS](https://github.com/kuldeep811p/MARCOS)** — Gemini-powered multimodal assistant prototype for exploring prompts, documents, and code-generation workflows. **[Live Demo](https://marcos-aub9ibee7-kuldeep-parmar-s-projects.vercel.app/)**
+- **[Speak-to-Report](https://github.com/kuldeep811p/speak-to-report)** — Voice-first civic grievance reporting prototype supporting Hindi and English, with citizen and officer workflows. **[Live Demo](https://speak-to-report.onrender.com/)**
+- **[MedSumm](https://github.com/kuldeep811p/medsumm)** — AI-assisted concept for organizing health records and preparing pre-consultation summaries. **[Project Demo](https://medsumm-kp.lovable.app/)**
+- **[AIML-CineMatch](https://github.com/kuldeep811p/AIML-cinematch)** — Hybrid movie recommender comparing popularity-based, collaborative-filtering, and SVD approaches.
+- **[LinguaAI Translator](https://github.com/kuldeep811p/Pinnacle-Labs--Lingua-AI-translator)** — Web-based translator with 26 language options and text-to-speech. **[Live Demo](https://kuldeep811p.github.io/Pinnacle-Labs--Lingua-AI-translator/)**
 
 ## 🌍 Open-Source Contributions
 
 - **[AutoXGB – PR #136](https://github.com/esploro-group/autoxgb/pull/136)** – Contributed a Python unit test to validate local GitHub links in `llms.txt`, including file and directory checks. The pull request was reviewed and merged into the project's `main` branch.
 - **[yt-dlp-cookie-master – PR #6](https://github.com/snowfox-rubait/yt-dlp-cookie-master/pull/6)** – Added unit tests for configuration handling, binary discovery, and cookie-output validation. The maintainer confirmed that all **27 tests passed** after the pull request was merged.
 
-## 💻 Tech Stack
+## 💻 Skills & Tools
 
 **Programming Languages**
 
@@ -39,14 +46,14 @@ I'm interested in building practical software and AI/ML solutions. I enjoy explo
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
 
-**AI/ML & Data Analysis**
+**AI/ML & Data Tools**
 
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=matplotlib&logoColor=white)
 ![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
 
-**Tools & Platforms**
+**Developer Tools & Platforms**
 
 ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
