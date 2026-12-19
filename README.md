@@ -23,9 +23,6 @@ I'm interested in building practical software and AI/ML solutions. I enjoy explo
 ## 🌍 Open-Source Contributions
 
 - **[AutoXGB – PR #136](https://github.com/esploro-group/autoxgb/pull/136)** – Contributed a Python unit test to validate local GitHub links in `llms.txt`, including file and directory checks. The pull request was reviewed and merged into the project's `main` branch.
-
-## 🧪 Testing & Project Contributions
-
 - **[yt-dlp-cookie-master – PR #6](https://github.com/kuldeep811p/yt-dlp-cookie-master/pull/6)** – Added unit tests for configuration handling, binary discovery, and cookie-output validation. The maintainer confirmed that all **27 tests passed** after the pull request was merged.
 
 ## 💻 Tech Stack
