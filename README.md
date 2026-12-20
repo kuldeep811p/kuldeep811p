@@ -9,7 +9,6 @@ I'm interested in building practical software and AI/ML solutions. I enjoy explo
 - 🌱 Currently strengthening my foundations in **Python, C++, JAVA, DSA, and machine learning**
 - 🤝 Interested in collaborating on meaningful AI/ML and software projects
 - 🎯 Open to **2027 internship opportunities** in AI/ML, software development, and related roles
-- 🎯 Open to **2027 internship opportunities** in AI/ML, software development, and related roles
 
 ## 🏆 Achievements & Experience
 
