@@ -31,6 +31,7 @@ I'm interested in building practical software and AI/ML solutions. I enjoy explo
 
 - **[AutoXGB – PR #136](https://github.com/esploro-group/autoxgb/pull/136)** – Contributed a Python unit test to validate local GitHub links in `llms.txt`, including file and directory checks. The pull request was reviewed and merged into the project's `main` branch.
 - **[yt-dlp-cookie-master – PR #6](https://github.com/snowfox-rubait/yt-dlp-cookie-master/pull/6)** – Added unit tests for configuration handling, binary discovery, and cookie-output validation. The maintainer confirmed that all **27 tests passed** after the pull request was merged.
+- **[BondFoundry – PR #133](https://github.com/esploro-group/bondfoundry/pull/133)** – Added a CI wheel smoke test that installs `bondfoundry-engine` into a clean Python 3.12 virtual environment and verifies the `bondfoundry-desk` and `bondfoundry-mcp` CLI commands. Approved and merged; all **16 CI checks passed**.
 
 ## 💻 Skills & Tools
 
