@@ -1,7 +1,7 @@
 # Hi, I'm Kuldeep Parmar 👋
 
 
-🎓 Integrated M.Tech student in **Artificial Intelligence & Machine Learning** at **VIT Bhopal University**.
+🎓 Integrated M.Tech student in **Artificial Intelligence & Machine Learning** at **VIT Bhopal University**..
 
 I'm interested in building practical software and AI/ML solutions. I enjoy exploring machine learning, working with data, and developing web applications while strengthening my problem-solving and development skills.
 
