@@ -15,7 +15,7 @@ I'm interested in building practical software and AI/ML solutions. I enjoy explo
 - **Google Gemini Student Ambassador — 2026 session:** Selected to represent the student community and promote learning around Gemini and AI.
 - **Unstop Campus Champion — 2026:** Encouraged students to explore learning activities, competitions, and opportunities on Unstop.
 - **CodSoft — 1-month internship:** Completed a one-month internship experience.
-- **Finalist — Scaler Whispr Flow Hackathon 2026:** Reached the final round with my team.
+- **Finalist — Scalar Wispr Flow Hackathon 2026:** Reached the final round with my team.
 - **Listed in [Esploro Talent](https://github.com/esploro-group/talent/blob/main/people/kuldeep811p.md) — 2026:** Added to the public developer directory after contributing to Esploro-group open-source projects.
 
 ## 🚀 Featured Projects
