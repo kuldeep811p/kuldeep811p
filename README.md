@@ -16,6 +16,7 @@ I'm interested in building practical software and AI/ML solutions. I enjoy explo
 - **Unstop Campus Champion — 2026:** Encouraged students to explore learning activities, competitions, and opportunities on Unstop.
 - **CodSoft — 1-month internship:** Completed a one-month internship experience.
 - **Finalist — Scaler Whispr Flow Hackathon 2026:** Reached the final round with my team.
+- **Listed in [Esploro Talent](https://github.com/esploro-group/talent/blob/main/people/kuldeep811p.md) — 2026:** Added to the public developer directory after contributing to Esploro-group open-source projects.
 
 ## 🚀 Featured Projects
 
@@ -31,6 +32,7 @@ I'm interested in building practical software and AI/ML solutions. I enjoy explo
 - **[AutoXGB – PR #136](https://github.com/esploro-group/autoxgb/pull/136)** – Contributed a Python unit test to validate local GitHub links in `llms.txt`, including file and directory checks. The pull request was reviewed and merged into the project's `main` branch.
 - **[yt-dlp-cookie-master – PR #6](https://github.com/snowfox-rubait/yt-dlp-cookie-master/pull/6)** – Added unit tests for configuration handling, binary discovery, and cookie-output validation. The maintainer confirmed that all **27 tests passed** after the pull request was merged.
 - **[BondFoundry – PR #133](https://github.com/esploro-group/bondfoundry/pull/133)** – Added a CI wheel smoke test that installs `bondfoundry-engine` into a clean Python 3.12 virtual environment and verifies the `bondfoundry-desk` and `bondfoundry-mcp` CLI commands. Approved and merged; all **16 CI checks passed**.
+- **[Esploro Talent – PR #225](https://github.com/esploro-group/talent/pull/225)** – Added my developer profile to the public Esploro Talent directory, including my work areas and links to merged contributions.
 
 ## 💻 Skills & Tools
 
